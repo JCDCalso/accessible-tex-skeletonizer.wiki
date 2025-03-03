@@ -2,8 +2,10 @@
 
 Welcome to the accessible-tex-skeletonizer wiki!
 
-Here you will find a bit more detailed documentation, as well as information and resources about accessibility.
+Here you will find a bit more detailed documentation of `accessible-tex-skeletonizer, as well as information and resources about accessibility.
 
-# About this project
+This wiki will serve to host the best practices for creating more accessible STEM course materials. Be sure to check the sidebar as more resources are added.
+
+# About this repo
 
 `accessible-tex-skeletonizer` was created for the [Disabilities and Computing Program](https://dcp.ucla.edu/) at UCLA. 
