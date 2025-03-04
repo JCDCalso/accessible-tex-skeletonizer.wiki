@@ -8,4 +8,4 @@ This wiki will serve to host the best practices for creating more accessible STE
 
 # About this repo
 
-`accessible-tex-skeletonizer` was created for the [Disabilities and Computing Program](https://dcp.ucla.edu/) at UCLA. 
+`accessible-tex-skeletonizer` was created for the [Disabilities and Computing Program](https://dcp.ucla.edu/) at UCLA. It is a workflow meant to create accessible Accompanying Documents
