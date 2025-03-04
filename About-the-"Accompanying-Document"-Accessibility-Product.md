@@ -10,7 +10,7 @@ These tools should absolutely be used when creating course content. It is much m
 
 In STEM courses, complex images, formulas, and diagrams are often presented to students as static images or screenshots. While providing alt text is essential where possible, it is not always sufficient to ensure full accessibility. Instead, we must reconsider how we create and communicate these concepts, prioritizing accessibility from the outset and designing content in a way that is inherently inclusive.
 
-# The "Accompanying Document" Style Provides a Bridge to More Accessible Content
+# The "Accompanying Document" Style 
 
 ## Background
 
