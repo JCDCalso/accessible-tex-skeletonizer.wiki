@@ -26,6 +26,12 @@ The screenshot is meant to serve as an orientation tool, which can be useful for
 The explanation portion under each slide allows for highly structured and detailed descriptions of technical concepts on the slide. This is where the true power of creating accessibility documents in LaTeX. These explanations go beyond the capabilities of basic alt text or even captioning. The strongly enforced structure of LaTeX, with proper headings, lists, mathematical typesetting, and granular control over formatting can and should be used in its entirety to communicate dense, technical topics.
 
 #### Example Explanation Portion using the ISS Diagram
-If we had a slide deck containing the diagram introduced earlier, we'd be severely limited using alt text to try to faithfully communicate the complete information provided by the image. 
+If we had a slide deck containing the diagram introduced earlier, we'd be severely limited using alt text to try to faithfully communicate the complete information provided by the image.
 
-![Diagram of the International Space Station with over forty labelled components, obtained from its main Wikipedia page.](<https://upload.wikimedia.org/wikipedia/commons/6/6f/ISS_configuration_2011-05_en.svg> "Diagram of the International Space Station with over forty labelled components, obtained from its main Wikipedia page.")
+| ![Diagram of the International Space Station with over forty labelled components, obtained from its main Wikipedia page.](https://upload.wikimedia.org/wikipedia/commons/6/6f/ISS_configuration_2011-05_en.svg "Diagram of the International Space Station with over forty labelled components, obtained from its main Wikipedia page.") |
+|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+
+
+Our alt text might say something like "Diagram of the International Space Station with over forty labelled components, obtained from its main Wikipedia page." We could _try_ to add more detail, such as there are four pairs of photvoltaic arrays, three labs, the Nauka multipurpose module highlighted as pending a Russian launch, etc." or even try to start listing the elements, but begin to violate the requirement that alt text is concise.
+
+In an accompanying doc, the image could be used as a 
