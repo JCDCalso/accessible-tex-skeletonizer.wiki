@@ -28,4 +28,4 @@ The explanation portion under each slide allows for highly structured and detail
 #### Example Explanation Portion using the ISS Diagram
 If we had a slide deck containing the diagram introduced earlier, we'd be severely limited using alt text to try to faithfully communicate the complete information provided by the image. 
 
-![Diagram of the International Space Station with over forty labelled components, obtained from its main Wikipedia page.](https://upload.wikimedia.org/wikipedia/commons/6/6f/ISS_configuration_2011-05_en.svg)
+![Diagram of the International Space Station with over forty labelled components, obtained from its main Wikipedia page.](<https://upload.wikimedia.org/wikipedia/commons/6/6f/ISS_configuration_2011-05_en.svg> "Diagram of the International Space Station with over forty labelled components, obtained from its main Wikipedia page.")
