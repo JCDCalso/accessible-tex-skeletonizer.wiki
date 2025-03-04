@@ -6,7 +6,8 @@ Academic course content is predominantly shared through slide decks, often in th
 
 These tools should absolutely be used when creating course content. It is much more efficient to create content with accessibility in mind from the beginning. But even with these tools, it can be difficult or intractable to create accessible STEM or technical content. No amount of alt text can make the following diagram of the International Space Station accessible:
 
-![Diagram of the International Space Station with over forty labelled components, obtained from its main Wikipedia page.](https://upload.wikimedia.org/wikipedia/commons/6/6f/ISS_configuration_2011-05_en.svg)
+![NASA diagram of the International Space Station with over forty labelled components, 3D rendering. Highly complex image used as an example for difficult alt text.](https://www.nasa.gov/wp-content/uploads/2023/05/iss-blowout-updated-view-2023-300.png "NASA diagram of the International Space Station with over forty labelled components, 3D rendering. Highly complex image used as an example for difficult alt text.") 
+
 In STEM courses, complex images, formulas, and diagrams are often presented to students as static images or screenshots. While providing alt text is essential where possible, it is not always sufficient to ensure full accessibility. Instead, we must reconsider how we create and communicate these concepts, prioritizing accessibility from the outset and designing content in a way that is inherently inclusive.
 
 # The "Accompanying Document" Style Provides a Bridge to More Accessible Content
@@ -28,10 +29,14 @@ The explanation portion under each slide allows for highly structured and detail
 #### Example Explanation Portion using the ISS Diagram
 If we had a slide deck containing the diagram introduced earlier, we'd be severely limited using alt text to try to faithfully communicate the complete information provided by the image.
 
-| ![Diagram of the International Space Station with over forty labelled components, obtained from its main Wikipedia page.](https://upload.wikimedia.org/wikipedia/commons/6/6f/ISS_configuration_2011-05_en.svg "Diagram of the International Space Station with over forty labelled components, obtained from its main Wikipedia page.") |
-|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+![NASA diagram of the International Space Station with over forty labelled components, 3D rendering. Highly complex image used as an example for difficult alt text.](https://www.nasa.gov/wp-content/uploads/2023/05/iss-blowout-updated-view-2023-300.png "NASA diagram of the International Space Station with over forty labelled components, 3D rendering. Highly complex image used as an example for difficult alt text.") 
 
+Our alt text might say something like "NASA 3D rendering of the International Space Station, exploded view with over forty labelled components." We could _try_ to add more detail, such as there are four pairs of photvoltaic arrays, three labs, there is a multipurpose module connected to a Russian node, etc." or even try to start listing the elements, but begin to violate the requirement that alt text is concise.
 
-Our alt text might say something like "Diagram of the International Space Station with over forty labelled components, obtained from its main Wikipedia page." We could _try_ to add more detail, such as there are four pairs of photvoltaic arrays, three labs, the Nauka multipurpose module highlighted as pending a Russian launch, etc." or even try to start listing the elements, but begin to violate the requirement that alt text is concise.
+In an accompanying doc, written in LaTeX, we have more options beyond alt text:
+* An entire subsection can be dedicated to this diagram, making use of LaTeX's strongly enforced heading structure. 
+* One subheading could be dedicated to a general takeaway of this image and its use in the context of the slide deck (i.e. is this a lecture on the use of photovoltaic arrays or on truss architecture of space-borne vessels?). 
+* Another subheading could employ a LaTeX `enumerate` or `itemize` environment to effectively communicate all the components in a structured way. 
+* Another subheading could detail the main connections or even separate components by use, type, etc.
 
-In an accompanying doc, the image could be used as a 
+This type of explanation, while lengthy, is far more accessible than any built-in accessibility tool provided by any document platform. This is largely due to the strong typesetting and structuring enforced by LaTeX.
