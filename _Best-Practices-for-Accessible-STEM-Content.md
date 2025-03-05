@@ -1,0 +1,1 @@
+This page will compile the guidelines and best practices developed during the research of this project.
