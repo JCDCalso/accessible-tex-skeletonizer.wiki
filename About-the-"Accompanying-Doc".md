@@ -1,3 +1,7 @@
+# About this repo
+
+`accessible-tex-skeletonizer` was created for the [Disabilities and Computing Program](https://dcp.ucla.edu/) at UCLA. It is a workflow meant to create accessible [Accompanying Documents](https://github.com/JCDCalso/accessible-tex-skeletonizer/wiki/About-the-%22Accompanying-Document%22-Accessibility-Product#the-accompanying-document-style) for academic courses.
+
 # Motivation
 
 This project sought to bridge a [fundamental gap in making technical STEM content accessible](https://github.com/JCDCalso/accessible-tex-skeletonizer/wiki/Background). The "Accompanying Doc" style grew out of the desire to transition content to LaTeX [(Why LaTeX?)](https://github.com/JCDCalso/accessible-tex-skeletonizer/wiki/Why-LaTeX%3F). Ideally, all content, including drawings and especially mathematical symbols, should be created in LaTeX, but it can be time-consuming to recreate presentation files (with all visual content). **The "Accompanying Doc" style can serve as a flexible and modular platform to bridge course content between their original presentation files to truly accessible digital content.**
