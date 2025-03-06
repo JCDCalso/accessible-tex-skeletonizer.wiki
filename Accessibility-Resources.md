@@ -7,3 +7,4 @@
 # Other Resources
 * [The W3C Web Accessibility Initiative](https://www.w3.org/WAI/)
 * [Information on WCAG](https://www.w3.org/WAI/standards-guidelines/wcag/)
+* [Section 508](https://www.section508.gov/develop/universal-design/)
