@@ -4,4 +4,5 @@
 ## General Accessibility Resources
 * [UCLA DCP Resources](https://dcp.ucla.edu/resources)
 ## STEM Accessibility
+* [General Guidelines for Alt Text in STEM](https://github.com/JCDCalso/accessible-tex-skeletonizer/wiki/Alt-Text-in-STEM:-General-Guidelines)
 * [Alt Text for DNA and RNA Sequences](https://github.com/JCDCalso/accessible-tex-skeletonizer/wiki/How-to-write-Alt-Text-for-DNA-and-RNA-Sequences)
