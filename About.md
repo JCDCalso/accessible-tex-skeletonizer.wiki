@@ -11,7 +11,7 @@ This project sought to bridge [a fundamental gap in making technical STEM conten
 The accessibility document is meant to accompany the slide deck that would have been distributed. It is simply a LaTeX article wherein a screenshot of each slide is accompanied by a breakdown of its contents. 
 
 ## The Screenshot/Slide Image
-The screenshot is meant to serve as an orientation tool, which can be useful for sighted or low-vision users who may want to switch between the original slide deck file and the accompanying file. Each screenshot should be appropriately captioned and have alt text that also provides the same context for screen reader users to orient themselves to the correct slide.
+The screenshot is meant to serve as an orientation tool, which can be useful for sighted or low-vision users who may want to switch between the original slide deck file and the accompanying file. Each screenshot should be appropriately captioned and have alt text that also provides the same context for screen reader users to orient themselves to the correct slide. LaTeX allows for captioning and (with appropriate packages) alt text.
 
 ## The Explanation or "Breakdown" Portion
 The explanation portion under each slide allows for highly structured and detailed descriptions of technical concepts on the slide. This is where the true power of creating accessibility documents in LaTeX. These explanations go beyond the capabilities of basic alt text or even captioning. The strongly enforced structure of LaTeX, with proper headings, lists, mathematical typesetting, and granular control over formatting can and should be used in its entirety to communicate dense, technical topics.
