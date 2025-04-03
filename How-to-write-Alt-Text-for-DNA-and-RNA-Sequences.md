@@ -57,5 +57,12 @@ In the case of gaps and deletions, it is necessary to explicitly write out "dash
 Example: Read 1 with gap AT-CAT becomes "A"-"T"-dash-"C"-"A"-"T".
 
 ### Discussion
+This method of converting reads into images with formatted alt text is most useful when the specific sequence is essential to the material—such as in a worked example of an algorithm where every base or gap carries meaning. In these cases, clear and accurate alt text enhances comprehension and ensures all users can follow the logic and outcomes of the example, regardless of how they access the content.
 
-Coming soon.
+However, this approach should be applied with intention and only in the right contexts. For instance, when sequences are used purely illustratively—such as to show a pool of random reads in a visualization—the specific composition of each sequence is often irrelevant. If a sighted user wouldn't be expected to inspect the details of each string, a screen reader user shouldn't have to either. In these cases, a grouped image with more general alt text (e.g., “Representative pool of sequences used for alignment example”) is more appropriate and less overwhelming.
+
+It’s also important to consider sequence length. While reading a six-base-pair sequence like “ATGCAT” aloud may be helpful, forcing a screen reader to articulate all 50 characters of a longer sequence every time a slide loads can quickly become tedious and obstructive. Keep it short and purposeful.
+
+Finally, converting text to images inherently makes that content uneditable. For dynamic materials—like slides, collaborative documents, or draft manuscripts—this can be a real limitation. When flexibility is key, you may want to prioritize screen reader-friendly text formatting over image conversion, especially if the accessibility gains are marginal in that context.
+
+In short: apply this method when the clarity of a specific sequence is pedagogically meaningful, keep it brief, and avoid overengineering visuals when the details aren’t essential to the learning experience.
