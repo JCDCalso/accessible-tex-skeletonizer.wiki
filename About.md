@@ -1,6 +1,6 @@
 # About this repo
 
-`accessible-tex-skeletonizer` was created for the [Disabilities and Computing Program](https://dcp.ucla.edu/) at UCLA. It is a workflow meant to create accessible [Accompanying Documents](https://github.com/JCDCalso/accessible-tex-skeletonizer/wiki/About-the-%22Accompanying-Document%22-Accessibility-Product#the-accompanying-document-style) for academic courses.
+`accessible-tex-skeletonizer` was created for the [Disabilities and Computing Program](https://dcp.ucla.edu/) at UCLA. It is a workflow meant to create accessible [Accompanying Documents](https://github.com/JCDCalso/accessible-tex-skeletonizer/wiki/About#structure-of-the-accompanying-document) for academic courses.
 
 # Motivation
 
