@@ -66,3 +66,7 @@ It’s also important to consider sequence length. While reading a six-base-pair
 Finally, converting text to images inherently makes that content uneditable. For dynamic materials—like slides, collaborative documents, or draft manuscripts—this can be a real limitation. When flexibility is key, you may want to prioritize screen reader-friendly text formatting over image conversion, especially if the accessibility gains are marginal in that context.
 
 In short: apply this method when the clarity of a specific sequence is pedagogically meaningful, keep it brief, and avoid overengineering visuals when the details aren’t essential to the learning experience.
+
+#### Helper code
+
+[Here's an easy code snippet](https://github.com/JCDCalso/quick-seq-alt-text) you can run from the command line if you find yourself writing a lot of this kind of alt text. 
