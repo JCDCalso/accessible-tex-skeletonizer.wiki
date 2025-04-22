@@ -4,7 +4,7 @@ This article demonstrates how one might use structure and LaTeX to verbosely des
 
 Descriptions or names of modules/parts were obtained and synthesized from the Wikipedia pages on the [International Space Station](https://en.wikipedia.org/wiki/International_Space_Station) and [Integrated Truss Structure](https://en.wikipedia.org/wiki/Integrated_Truss_Structure#). Please note the author of this page does not have a background in aerospace, therefore excuse any erroneous or neglected information.
 
-A [discussion]() page will highlight key components that make this an excellent example of accessible structured verbose descriptions. 
+A [discussion](https://github.com/JCDCalso/accessible-tex-skeletonizer/wiki/Discussion-of-Example-Verbose-Description) page will highlight key components that make this an excellent example of accessible structured verbose descriptions. 
 
 # Diagram of the ISS
 
