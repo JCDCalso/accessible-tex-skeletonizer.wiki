@@ -6,7 +6,7 @@ Descriptions or names of modules/parts were obtained and synthesized from the Wi
 
 A [discussion]() page will highlight key components that make this an excellent example of accessible structured verbose descriptions. 
 
-# Diagram of the ISS - H
+# Diagram of the ISS
 
 ![NASA diagram of the International Space Station with over forty labelled components, 3D rendering. Highly complex image used as an example for difficult alt text, verbose description below.](https://www.nasa.gov/wp-content/uploads/2023/05/iss-blowout-updated-view-2023-300.png "NASA diagram of the International Space Station with over forty labelled components, 3D rendering. Highly complex image used as an example for difficult alt text, verbose description below.") 
 
@@ -37,7 +37,7 @@ The Integrated Truss Structure elements span the image from the lower-left to th
 	- A module labelled ``AMS'' on top of both S3/S4 ITS
 `\end{itemize}`
 - S3/S4 ITS connects to S1 ITS directly, which has an Enhanced Integrated Boom Assembly (EIBA) holding the Starboard HRS (Heat Rejector Subsystem) Radiator. This HRS looks like multiple blank, kinked panels as large as the solar arrays, but is oriented at a perpendicular angle to the axis of both the ISS and the arrays.
-- The S1 ITS connects to the S0 ITS. There are several functional and research modules here, which will be discussed at length in a [different section](TODO: self link). The linear bus architecture continues towards the top right of the image from here, mirroring the previous ITS described.
+- The S1 ITS connects to the S0 ITS. There are several functional and research modules here, which will be discussed at length in a [different section](#research-berthing-and-docking-modules). The linear bus architecture continues towards the top right of the image from here, mirroring the previous ITS described.
 - The P1 ITS is the adjacent mirror of the S1 ITS connecting to the other side of S0. It has the same boom assembly (unlabelled) and the Port side Heat Rejector Subsystem Radiator (labelled).
 - P1 ITS connects to the P3/P4 ITS, again illustrated in a combined fashion. The P3/P4 ITS is a mirrored copy with some of the same components as its starboard counterpart, labelled with different numbers:
 `\begin{itemize} % For a nested sublist`
