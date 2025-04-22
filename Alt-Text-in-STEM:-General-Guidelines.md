@@ -26,6 +26,6 @@ It is essential that any accompanying data tables are [properly formatted with s
 
 # Long Description
 
-The purpose of this repository is the implementation of long descriptions as accompanying documents in LaTeX. An exemplar of such is provided. It is important to emphasize that alt text is still necessary to communicate key context-aware details and to indicate the existence and location of a long description. 
+The purpose of this repository is the implementation of long descriptions as accompanying documents in LaTeX. [An exemplar of such](https://github.com/JCDCalso/accessible-tex-skeletonizer/wiki/Example-Verbose-Description-of-a-Complex-Image) is provided. It is important to emphasize that alt text is still necessary to communicate key context-aware details and to indicate the existence and location of a long description. 
 
 **Never include hyperlinks** in alt text. This violates both functional and semantic expectations of screen reader interaction.
