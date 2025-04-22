@@ -52,7 +52,7 @@ The Integrated Truss Structure elements span the image from the lower-left to th
 ### Research, Berthing, and Docking Modules
 `\subsection{Research, Berthing, and Docking Modules}`
 
-Components of various non-truss modules are exploded in at perpendicular angles to the linear bus architecture. The majority of these components are NASA, JAXA, and ESA elements in the lower right corner of the image, and ROSCOCOSMOS elements in the upper left (on the other side of the linear bus architecture). Note these elements are all interconnected and illustrated as building off the S0 ITS discussed in the [linear bus architecture section](TODO: self link).
+Components of various non-truss modules are exploded in at perpendicular angles to the linear bus architecture. The majority of these components are NASA, JAXA, and ESA elements in the lower right corner of the image, and ROSCOCOSMOS elements in the upper left (on the other side of the linear bus architecture). Note these elements are all interconnected and illustrated as building off the S0 ITS discussed in the [linear bus architecture section](#components-of-the-linear-bus-architecture).
 
 #### NASA, JAXA, CSA, ESA Elements (Lower Right Quadrant of Image)
 `\subsubsection{NASA, JAXA, CSA ESA Elements (Lower Right Quadrant of Image)}`
@@ -66,7 +66,7 @@ Components connect to each other via nodes and labs, which may also have their o
 - A large cylinder labelled the ``US Lab'' mates directly to the bottom of the S0 ITS. Note that the S0 ITS has braces that appear to hold the top of the US Lab. Lab modules have circular ports that mate and connect with adjacent lab modules.
 - The S0 ITS also has a Mobile Servicing System (MSS) connected to both it and the US Lab. It is the only element color coded for CSA.
 - The US Lab has a small exterior element labelled ``ESP 1.''
-- The US Lab connects to Node 1 on its upper left side (from the point of view of the image), which will then connect to the [modules situated to the upper left](TODO: self link) of the image. These will be discussed in a different section.
+- The US Lab connects to Node 1 on its upper left side (from the point of view of the image), which will then connect to the [modules in the upper left](#roscocosmos-and-nasa-elements-upper-left-quadrant-of-image) of the image. These will be discussed in a different section.
 - The US Lab connects to Node 2 on its lower right.
 `\end{itemize}`
 
@@ -84,7 +84,7 @@ Components connect to each other via nodes and labs, which may also have their o
 	- To the terminal end of Node 3 is the ``NanoRacks Bishop Airlock.''
 `\end{itemize}`
 - On top of Node 1 is the Z1 Integrated Truss Structure (ITS).
-- Node 1 connects back to the US Lab to the lower right and to the [ROSCOCOSMOS elements on the upper left](TODO: self link) of the image.
+- Node 1 connects back to the US Lab to the lower right and to the [ROSCOCOSMOS elements on the upper left](#roscocosmos-and-nasa-elements-upper-left-quadrant-of-image) of the image.
 `\end{itemize}`
 
 ##### Node 2
@@ -108,7 +108,7 @@ This concludes all elements in the lower right of the image.
 #### ROSCOCOSMOS and NASA Elements (Upper Left Quadrant of Image)
 `\subsubsection{ROSCOCOSMOS and NASA Elements (Upper Left Quadrant of Image)}`
 `\begin{itemize}`
-- The following components are labelled on the other side of the linear bus architecture, connected to [Node 1](TODO: self link) via Pressurized Mating Adapter (PMA) 1. 
+- The following components are labelled on the other side of the linear bus architecture, connected to [Node 1](#node-1-and-node-3) via Pressurized Mating Adapter (PMA) 1. 
 - PMA 1 is illustrated as a larger black coupling with a boom arm, it tapers from the large cylindrical shape of Node 1 to the smaller tapered end of the Functional Cargo Block (FGB).
 - The Functional Cargo Block (FGB) is a large cylindrical structure, but unlike the lab structures it has solar panel arrays and a smaller extrusion on one terminal end. FGB and PMA 1 are both NASA elements.
 - Under the FGB is the Mini-Research Module (MRM) 1, a ROSCOCOSMOS element. It is a cylindrical structure, smaller than the other labs, with several bracing extrusions on the outside.
