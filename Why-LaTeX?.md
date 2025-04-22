@@ -44,7 +44,7 @@ We encourage the LaTeX community to build upon this foundation. There’s a clea
 
 One of the biggest strengths of LaTeX from an accessibility perspective is that it doesn’t require asking instructors or content creators to adopt a niche or specialized tool. LaTeX is already in use across countless scientific and technical fields for typesetting equations, structuring research papers, and formatting presentations. In fact, in many graduate programs and research environments, a baseline familiarity with LaTeX is expected.
 
-This widespread academic adoption means LaTeX isn’t just an accessibility tool—it’s a *disciplinary norm*. Using LaTeX to generate accessible supporting documents allows us to:
+Its status as a disciplinary norm means that using LaTeX to generate accessible supporting documents allows us to:
 - Integrate seamlessly into existing authoring workflows, rather than asking subject matter experts to relearn a new platform.
 - Leverage an extensive ecosystem of templates, packages, and community support.
 - Distribute materials that mirror the structure and formatting of published research, helping students prepare for real-world academic and industry environments.
