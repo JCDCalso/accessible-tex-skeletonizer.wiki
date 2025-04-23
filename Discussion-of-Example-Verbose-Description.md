@@ -29,13 +29,3 @@ A level of interactivity is achieved with descriptive hyperlinks that link to ot
 This tool is another reason why markup languages (HTML, LaTeX, Markdown) are significantly more accessible than standard word processors (Word, Docs). Word processing software does not have the same native and **portable** support for self-referencing. 
 
 It is imperative that accessibility engineers who make use of self-referencing hyperlinks follow the tenets of [descriptive hyperlinks](https://www.section508.gov/blog/accessibility-bytes/descriptive-links-and-hypertext/) and [relevant documentation for LaTeX hyperref](https://ctan.org/pkg/hyperref).
-
-# Final Points
-
-## Long Descriptions Are Not Supplemental
-
-Do **not** add information to long descriptions (or [Accompanying Accessibility Documents](https://github.com/JCDCalso/accessible-tex-skeletonizer/wiki/About#structure-of-the-accompanying-document)) that was otherwise excluded in the original content. It may be tempting to "sneak in" additional information into these accessible formats (similar to how some designers might try to use alt text as a caption). The structured long description might be especially tempting, given the opportunities for adding more sections and subsections. 
-
-In the example description, the author did not include information that was not native to the image itself. No additional details were provided about what the purpose of each module was, for example. This provides for an equal experience between users who rely only on the image and users who rely on alt text and long descriptions. 
-
-A somewhat contradictory caveat to this is the concept of tailoring descriptions to the context the image is used in. One may choose to highlight the chronology of how these elements were added if the image was used in the context of a lecture detailing the various missions that added to the ISS. In this scenario, extra information - both implicit and explicit - is inevitable and a sign of thoughtful remediation.
