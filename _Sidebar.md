@@ -11,3 +11,4 @@
 * [Good Accompanying Documents](https://github.com/JCDCalso/accessible-tex-skeletonizer/wiki/Accompanying-Doc-Best-Practices)
 * [Example Long Description of the International Space Station](https://github.com/JCDCalso/accessible-tex-skeletonizer/wiki/Example-Verbose-Description-of-a-Complex-Image)
 * [Discussion of the ISS Example](https://github.com/JCDCalso/accessible-tex-skeletonizer/wiki/Discussion-of-Example-Verbose-Description)
+* Hyperref in LaTeX
