@@ -33,4 +33,4 @@ Accessibility engineers collaborating with instructional staff may elect to deve
 * Consider working in "two-way linking:" 
    - If Slide 39 references Slide 14, consider working in a natural link on Slide 14 allowing readers to avoid manually scrolling back to Slide 39. 
    - Do so in a way that is still relevant to Slide 14.
-   - In our [earlier example of the k-means algorithm], a natural "forward link" in Slide 2 to Slide 7 may say "This current initialization of centroids will be **updated** after the following assignment steps."
+   - In our [earlier example of the k-means algorithm](https://github.com/JCDCalso/accessible-tex-skeletonizer/wiki/Hyperref-for-Accessibility#example-setup-for-explaining-the-k-means-algorithm), a natural "forward link" in Slide 2 to Slide 7 may say "This current initialization of centroids will be **updated** after the following assignment steps."
