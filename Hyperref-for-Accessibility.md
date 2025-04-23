@@ -25,9 +25,12 @@ We recommend creating links to slides that establish core illustrations, so that
 
 ## Linking to an Appendix of Long/Textual Descriptions
 
-Accessibility engineers who work closely with instructional staff may choose to create prose-form study guides that supplement accompanying documents. While our
+Accessibility engineers who work closely with instructional staff may choose to create prose-form content that supplement Accompanying Documents. The DCP's [best practices for Accompanying Documents](https://github.com/JCDCalso/accessible-tex-skeletonizer/wiki/Accompanying-Doc-Best-Practices#long-descriptions-are-not-supplemental) still advises against treating these accessibility documents as opportunities to add **additional** information that was not in the original course content. However, motivated instructional staff and content authors may find value creating text-based versions of their content. These can be distributed as part of the class natively, or can be appended to Accompanying Documents. Relevant sections can be linked to slides, allowing readers on-demand text that captures the same information as the slides without the accessibility obstacle of complex images. 
 
 # Best Practices
 
 * Follow guidelines for [descriptive hyperlinks](https://www.section508.gov/blog/accessibility-bytes/descriptive-links-and-hypertext/)
-* 
+* Consider working in "two-way linking:" 
+   - If Slide 39 references Slide 14, consider working in a natural link on Slide 14 allowing readers to avoid manually scrolling back to Slide 39. 
+   - Do so in a way that is still relevant to Slide 14.
+   - In our [earlier example of the k-means algorithm], a natural "forward link" in Slide 2 to Slide 7 may say "This current initialization of centroids will be **updated** after the following assignment steps."
