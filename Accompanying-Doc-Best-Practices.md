@@ -21,3 +21,11 @@ For the `article` document class, LaTeX has the following levels of depth
 At the time of this writing, [our template](https://github.com/JCDCalso/accessible-tex-skeletonizer) reserves `\section{}` for each slide. There is a `\subsection{}` for the slide image/screenshot and a `\subsection{}` for the accompanying text/descriptors/etc.
 
 We actively encourage that the other heading levels be used to maximize the logical organization of the accompanying document and the verbose descriptions that make up each slide.
+
+# Long Descriptions Are Not Supplemental
+
+Do **not** add information to long descriptions (or [Accompanying Accessibility Documents](https://github.com/JCDCalso/accessible-tex-skeletonizer/wiki/About#structure-of-the-accompanying-document)) that was otherwise excluded in the original content. It may be tempting to "sneak in" additional information into these accessible formats (similar to how some designers might try to use alt text as a caption). The structured long description might be especially tempting, given the opportunities for adding more sections and subsections. 
+
+In the example description, the author did not include information that was not native to the image itself. No additional details were provided about what the purpose of each module was, for example. This provides for an equal experience between users who rely only on the image and users who rely on alt text and long descriptions. 
+
+A somewhat contradictory caveat to this is the concept of tailoring descriptions to the context the image is used in. One may choose to highlight the chronology of how these elements were added if the image was used in the context of a lecture detailing the various missions that added to the ISS. In this scenario, extra information - both implicit and explicit - is inevitable and a sign of thoughtful remediation.
