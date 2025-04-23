@@ -2,6 +2,9 @@
 
 `hyperref` is a LaTeX package allowing cross-referencing in documents, creating hyperlinks not only to external URLs but also to sections and subsections within the document. The ability to incorporate self-referential linking is a notable accessibility benefit of LaTeX, and the DCP encourages accessibility engineers to use `hyperref` in Accompanying Documents.
 
+* [CTAN package documentation](https://ctan.org/pkg/hyperref)
+* [Overleaf article on hyperlinks](https://www.overleaf.com/learn/latex/Hyperlinks) (includes other methods not discussed in this article).
+
 # Use Cases
 
 Below we outline ways wherein we've used `hypperref` to create accessible documents. 
